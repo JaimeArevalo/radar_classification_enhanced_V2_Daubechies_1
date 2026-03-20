@@ -1,0 +1,203 @@
+SNR PERFORMANCE EVALUATION REPORT
+==================================================
+
+MODEL INFORMATION:
+- Model path: results/models/final_model.h5
+- Dataset: /Users/felixsuarez/Downloads/RadComOta2.45GHz.hdf5
+- Evaluation date: 2025-07-29 20:22:03.315246
+
+EVALUATION RESULTS:
+------------------------------
+SNR -10 dB:
+  - Accuracy: 0.1225
+  - Precision: 0.0619
+  - Recall: 0.1225
+  - F1-Score: 0.0822
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR -8 dB:
+  - Accuracy: 0.1225
+  - Precision: 0.0638
+  - Recall: 0.1225
+  - F1-Score: 0.0839
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR -6 dB:
+  - Accuracy: 0.1225
+  - Precision: 0.0612
+  - Recall: 0.1225
+  - F1-Score: 0.0817
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR -4 dB:
+  - Accuracy: 0.1250
+  - Precision: 0.0595
+  - Recall: 0.1250
+  - F1-Score: 0.0806
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR -2 dB:
+  - Accuracy: 0.1225
+  - Precision: 0.0619
+  - Recall: 0.1225
+  - F1-Score: 0.0822
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 0 dB:
+  - Accuracy: 0.1200
+  - Precision: 0.0612
+  - Recall: 0.1200
+  - F1-Score: 0.0811
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 2 dB:
+  - Accuracy: 0.1250
+  - Precision: 0.0613
+  - Recall: 0.1250
+  - F1-Score: 0.0822
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 4 dB:
+  - Accuracy: 0.1250
+  - Precision: 0.0613
+  - Recall: 0.1250
+  - F1-Score: 0.0822
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 6 dB:
+  - Accuracy: 0.1200
+  - Precision: 0.0600
+  - Recall: 0.1200
+  - F1-Score: 0.0800
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 8 dB:
+  - Accuracy: 0.1250
+  - Precision: 0.0613
+  - Recall: 0.1250
+  - F1-Score: 0.0822
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 10 dB:
+  - Accuracy: 0.1250
+  - Precision: 0.0619
+  - Recall: 0.1250
+  - F1-Score: 0.0828
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 12 dB:
+  - Accuracy: 0.1225
+  - Precision: 0.0631
+  - Recall: 0.1225
+  - F1-Score: 0.0830
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 14 dB:
+  - Accuracy: 0.1225
+  - Precision: 0.0612
+  - Recall: 0.1225
+  - F1-Score: 0.0817
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 16 dB:
+  - Accuracy: 0.1250
+  - Precision: 0.0607
+  - Recall: 0.1250
+  - F1-Score: 0.0817
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+SNR 18 dB:
+  - Accuracy: 0.1225
+  - Precision: 0.0630
+  - Recall: 0.1225
+  - F1-Score: 0.0830
+  - Loss: 0.0000
+  - Samples: 400
+  - AM Accuracy: 0.0000
+  - AM Precision: 0.0000
+  - AM Recall: 0.0000
+  - AM F1: 0.0000
+
+AVERAGE PERFORMANCE:
+------------------------------
+Average Accuracy: 0.1232
+Average Precision: 0.0616
+Average Recall: 0.1232
+Average F1-Score: 0.0820
+Average Loss: 0.0000
+
+PERFORMANCE ANALYSIS:
+------------------------------
+Best SNR Level: -4 dB (Accuracy: 0.1250)
+Worst SNR Level: 0 dB (Accuracy: 0.1200)
+Performance Range: 0.0050

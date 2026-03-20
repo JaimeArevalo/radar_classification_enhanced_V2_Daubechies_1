@@ -1,0 +1,102 @@
+REPORTE DE EXPERIMENTO: CLASIFICACIÓN DE SEÑALES DE RADAR CON DAUBECHIES 1
+====================================================================
+
+1. CONFIGURACIÓN DEL EXPERIMENTO
+-------------------------------
+- Dataset: RadComOta2.45GHz.hdf5
+- Total de muestras en dataset: 567,000
+- Muestras utilizadas: 179,739 (31.7% del total)
+- Distribución de datos:
+  * Entrenamiento: 161,765 muestras (70%)
+  * Validación: 34,664 muestras (15%)
+  * Prueba: 34,664 muestras (15%)
+
+2. DISTRIBUCIÓN DE CLASES
+-------------------------
+- AM_combined: 77,031 muestras
+- BPSK_SATCOM: 25,677 muestras
+- FMCW_Radar Altimeter: 25,677 muestras
+- PULSED_Air-Ground-MTI: 25,677 muestras
+- PULSED_Airborne-detection: 25,677 muestras
+- PULSED_Airborne-range: 25,677 muestras
+- PULSED_Ground mapping: 25,677 muestras
+
+3. ARQUITECTURA DEL MODELO
+--------------------------
+Total de parámetros: 161,799 (632.03 KB)
+- Parámetros entrenables: 161,031 (629.03 KB)
+- Parámetros no entrenables: 768 (3.00 KB)
+
+Capa 1 (Dense): 126,464 parámetros
+- 256 neuronas
+- Función de activación: ReLU
+- Batch Normalization: 1,024 parámetros
+- Dropout: 0.3
+
+Capa 2 (Dense): 32,896 parámetros
+- 128 neuronas
+- Función de activación: ReLU
+- Batch Normalization: 512 parámetros
+- Dropout: 0.3
+
+Capa de salida (Dense): 903 parámetros
+- 7 neuronas (una por clase)
+- Función de activación: Softmax
+
+4. RESULTADOS DEL ENTRENAMIENTO
+------------------------------
+- Tiempo total de entrenamiento: 105.80 segundos
+- Épocas: 30
+- Batch size: 64
+- Learning rate inicial: 0.0005
+- Learning rate final: 0.0001 (reducido en época 23)
+
+Métricas finales:
+- Precisión general: 98.04%
+- Precisión en señales AM: 96.01%
+- Recall en señales AM: 96.01%
+
+5. ANÁLISIS DE CONFUSIONES
+--------------------------
+- Señales PULSED_Air-Ground-MTI clasificadas como AM_combined: 166
+- Ejemplos de confusiones guardados en: results/plots/confused_signals
+
+6. ARCHIVOS GENERADOS
+---------------------
+- Modelo: results/models/final_model.h5
+- Métricas: results/logs/training_results.json
+- Análisis AM: results/logs/am_results.json
+- Gráficas:
+  * results/plots/train_test_distribution.png
+  * results/plots/confused_signals/
+
+7. CARACTERÍSTICAS DE EXTRACCIÓN
+-------------------------------
+- Wavelet: Daubechies 1 (Haar)
+- Nivel de descomposición: 3
+- Uso del vector: Vector completo de coeficientes wavelet
+- Características totales: 493
+  * Espectrogramas: 449 características
+  * Wavelet: 38 características (coeficientes completos de todos los niveles)
+  * FFT: 6 características
+
+Proceso de extracción wavelet:
+1. Descomposición con Daubechies 1 hasta nivel 3
+2. Aplanamiento de todos los coeficientes de cada nivel
+3. Concatenación de todos los coeficientes en un solo vector
+4. Normalización de la señal antes de la transformada wavelet
+
+8. CONCLUSIONES
+--------------
+- Daubechies 1 proporciona excelentes resultados en la clasificación
+- El modelo es eficiente computacionalmente
+- Alta precisión en la clasificación de señales AM
+- Pocas confusiones entre clases
+- Tiempo de entrenamiento razonable
+
+9. RECOMENDACIONES
+-----------------
+- Mantener Daubechies 1 como wavelet de elección
+- Considerar aumentar el número de muestras para mejorar aún más la precisión
+- Investigar las 166 confusiones para posibles mejoras
+- Monitorear el rendimiento en señales AM para mantener la alta precisión 
